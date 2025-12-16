@@ -1,0 +1,118 @@
+{
+    "sourceFile": "index.htm",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 25,
+            "patches": [
+                {
+                    "date": 1765857324980,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1765857336657,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,5 +8,5 @@\n     <link rel=\"stylesheet\" href=\"styles.css\">\n </head>\n <body>\n     <h1>OAuth 실습</h1>\n-    \n\\ No newline at end of file\n+    <button id=\"ka\">Login with OAuth</button>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1765857343217,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,5 +8,5 @@\n     <link rel=\"stylesheet\" href=\"styles.css\">\n </head>\n <body>\n     <h1>OAuth 실습</h1>\n-    <button id=\"ka\">Login with OAuth</button>\n\\ No newline at end of file\n+    <button id=\"kakao\"></button>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1765857349003,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,5 +8,6 @@\n     <link rel=\"stylesheet\" href=\"styles.css\">\n </head>\n <body>\n     <h1>OAuth 실습</h1>\n-    <button id=\"kakao\"></button>\n\\ No newline at end of file\n+    <button id=\"kakao\">카카오 로그인</button>\n+    <button id=\"naver\">네이버 로그인</button>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1765857354689,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,5 +9,8 @@\n </head>\n <body>\n     <h1>OAuth 실습</h1>\n     <button id=\"kakao\">카카오 로그인</button>\n-    <button id=\"naver\">네이버 로그인</button>\n\\ No newline at end of file\n+    <button id=\"naver\">네이버 로그인</button>\n+    <main>\n+        \n+    </main>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1765857366084,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -11,6 +11,7 @@\n     <h1>OAuth 실습</h1>\n     <button id=\"kakao\">카카오 로그인</button>\n     <button id=\"naver\">네이버 로그인</button>\n     <main>\n+        <img/>\n         \n     </main>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1765857374146,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,6 +12,6 @@\n     <button id=\"kakao\">카카오 로그인</button>\n     <button id=\"naver\">네이버 로그인</button>\n     <main>\n         <img/>\n-        \n+        <div></div>\n     </main>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1765857381425,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,6 +12,6 @@\n     <button id=\"kakao\">카카오 로그인</button>\n     <button id=\"naver\">네이버 로그인</button>\n     <main>\n         <img/>\n-        <div></div>\n+        <div>유</div>\n     </main>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1765857386720,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,6 +12,6 @@\n     <button id=\"kakao\">카카오 로그인</button>\n     <button id=\"naver\">네이버 로그인</button>\n     <main>\n         <img/>\n-        <div>유</div>\n+        <div>유저 이름 : <</div>\n     </main>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1765857398391,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,6 +12,6 @@\n     <button id=\"kakao\">카카오 로그인</button>\n     <button id=\"naver\">네이버 로그인</button>\n     <main>\n         <img/>\n-        <div>유저 이름 : <</div>\n+        <div>유저 이름 : <span id=\"\"></span></div>\n     </main>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1765857404894,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,6 +12,6 @@\n     <button id=\"kakao\">카카오 로그인</button>\n     <button id=\"naver\">네이버 로그인</button>\n     <main>\n         <img/>\n-        <div>유저 이름 : <span id=\"\"></span></div>\n+        <div>유저 이름 : <span id=\"user_name\"></span></div>\n     </main>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1765857409951,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -13,5 +13,6 @@\n     <button id=\"naver\">네이버 로그인</button>\n     <main>\n         <img/>\n         <div>유저 이름 : <span id=\"user_name\"></span></div>\n+        \n     </main>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1765857415360,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -13,6 +13,6 @@\n     <button id=\"naver\">네이버 로그인</button>\n     <main>\n         <img/>\n         <div>유저 이름 : <span id=\"user_name\"></span></div>\n-        \n+        <button id=\"logout\">로그아웃</button>\n     </main>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1765857421225,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,5 +14,6 @@\n     <main>\n         <img/>\n         <div>유저 이름 : <span id=\"user_name\"></span></div>\n         <button id=\"logout\">로그아웃</button>\n-    </main>\n\\ No newline at end of file\n+    </main>\n+    <script src=\"index.js\"></script>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1765857431611,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -15,5 +15,5 @@\n         <img/>\n         <div>유저 이름 : <span id=\"user_name\"></span></div>\n         <button id=\"logout\">로그아웃</button>\n     </main>\n-    <script src=\"index.js\"></script>\n\\ No newline at end of file\n+    <script src=\"http\"></script>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1765857438288,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -15,5 +15,5 @@\n         <img/>\n         <div>유저 이름 : <span id=\"user_name\"></span></div>\n         <button id=\"logout\">로그아웃</button>\n     </main>\n-    <script src=\"http\"></script>\n\\ No newline at end of file\n+    <script src=\"http://cdn.\"></script>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1765857445966,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -15,5 +15,5 @@\n         <img/>\n         <div>유저 이름 : <span id=\"user_name\"></span></div>\n         <button id=\"logout\">로그아웃</button>\n     </main>\n-    <script src=\"http://cdn.\"></script>\n\\ No newline at end of file\n+    <script src=\"http://cdn.jsdelivr\"></script>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1765857453123,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -15,5 +15,5 @@\n         <img/>\n         <div>유저 이름 : <span id=\"user_name\"></span></div>\n         <button id=\"logout\">로그아웃</button>\n     </main>\n-    <script src=\"http://cdn.jsdelivr\"></script>\n\\ No newline at end of file\n+    <script src=\"http://cdn.jsdelivr.net\"></script>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1765857458607,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -15,5 +15,5 @@\n         <img/>\n         <div>유저 이름 : <span id=\"user_name\"></span></div>\n         <button id=\"logout\">로그아웃</button>\n     </main>\n-    <script src=\"http://cdn.jsdelivr.net\"></script>\n\\ No newline at end of file\n+    <script src=\"http://cdn.jsdelivr.net/npm/\"></script>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1765857464175,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -15,5 +15,5 @@\n         <img/>\n         <div>유저 이름 : <span id=\"user_name\"></span></div>\n         <button id=\"logout\">로그아웃</button>\n     </main>\n-    <script src=\"http://cdn.jsdelivr.net/npm/\"></script>\n\\ No newline at end of file\n+    <script src=\"http://cdn.jsdelivr.net/npm/axios\"></script>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1765857470905,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -15,5 +15,5 @@\n         <img/>\n         <div>유저 이름 : <span id=\"user_name\"></span></div>\n         <button id=\"logout\">로그아웃</button>\n     </main>\n-    <script src=\"http://cdn.jsdelivr.net/npm/axios\"></script>\n\\ No newline at end of file\n+    <script src=\"http://cdn.jsdelivr.net/npm/axios/dist/\"></script>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1765857478060,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -15,5 +15,5 @@\n         <img/>\n         <div>유저 이름 : <span id=\"user_name\"></span></div>\n         <button id=\"logout\">로그아웃</button>\n     </main>\n-    <script src=\"http://cdn.jsdelivr.net/npm/axios/dist/\"></script>\n\\ No newline at end of file\n+    <script src=\"http://cdn.jsdelivr.net/npm/axios/dist/axios.min\"></script>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1765857484556,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -15,5 +15,6 @@\n         <img/>\n         <div>유저 이름 : <span id=\"user_name\"></span></div>\n         <button id=\"logout\">로그아웃</button>\n     </main>\n-    <script src=\"http://cdn.jsdelivr.net/npm/axios/dist/axios.min\"></script>\n\\ No newline at end of file\n+    <script src=\"http://cdn.jsdelivr.net/npm/axios/dist/axios.min.js\"></script>\n+    <script src=\"app.js\"></script>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1765857490657,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -16,5 +16,5 @@\n         <div>유저 이름 : <span id=\"user_name\"></span></div>\n         <button id=\"logout\">로그아웃</button>\n     </main>\n     <script src=\"http://cdn.jsdelivr.net/npm/axios/dist/axios.min.js\"></script>\n-    <script src=\"app.js\"></script>\n\\ No newline at end of file\n+    <script src=\"\"></script>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1765857497623,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -16,5 +16,5 @@\n         <div>유저 이름 : <span id=\"user_name\"></span></div>\n         <button id=\"logout\">로그아웃</button>\n     </main>\n     <script src=\"http://cdn.jsdelivr.net/npm/axios/dist/axios.min.js\"></script>\n-    <script src=\"\"></script>\n\\ No newline at end of file\n+    <script src=\"login.js\"></script>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1765857644549,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,9 +4,9 @@\n     <meta charset=\"UTF-8\">\n     <meta name=\"viewport\" content=\"width=device-width, \n     initial-scale=1.0\">\n     <title>Document</title>\n-    <link rel=\"stylesheet\" href=\"styles.css\">\n+    <link rel=\"stylesheet\" href=\"style.css\">\n </head>\n <body>\n     <h1>OAuth 실습</h1>\n     <button id=\"kakao\">카카오 로그인</button>\n@@ -16,5 +16,7 @@\n         <div>유저 이름 : <span id=\"user_name\"></span></div>\n         <button id=\"logout\">로그아웃</button>\n     </main>\n     <script src=\"http://cdn.jsdelivr.net/npm/axios/dist/axios.min.js\"></script>\n-    <script src=\"login.js\"></script>\n\\ No newline at end of file\n+    <script src=\"login.js\"></script>\n+</body>\n+</html>\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1765857324980,
+            "name": "Commit-0",
+            "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, \n    initial-scale=1.0\">\n    <title>Document</title>\n    <link rel=\"stylesheet\" href=\"styles.css\">\n</head>\n<body>\n    <h1>OAuth 실습</h1>\n    "
+        }
+    ]
+}
